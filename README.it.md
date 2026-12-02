@@ -49,7 +49,7 @@ Scarica `index.html` e aprilo nel browser; funziona completamente senza internet
 
 ## Licenza
 
-Licenza MIT — vedi il file LICENSE
+Licenza Apache-2.0 — vedi il file LICENSE
 
 ## Audit
 
@@ -110,4 +110,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf. L'app menziona A
 
 ## Riepilogo
 
-Un atlante in lingua rumena, in un unico file, di 19 giochi della famiglia del ramino (ramino rumeno, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong semplificato e altri), ciascuno giocabile contro un avversario IA. Nessuna memorizzazione e nessuna richiesta di rete. Licenza MIT.
+Un atlante in lingua rumena, in un unico file, di 19 giochi della famiglia del ramino (ramino rumeno, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong semplificato e altri), ciascuno giocabile contro un avversario IA. Nessuna memorizzazione e nessuna richiesta di rete. Licenza Apache-2.0.

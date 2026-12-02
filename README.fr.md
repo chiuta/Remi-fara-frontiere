@@ -49,7 +49,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il fonctionne enti�
 
 ## Licence
 
-Licence MIT — voir le fichier LICENSE
+Licence Apache-2.0 — voir le fichier LICENSE
 
 ## Audit
 
@@ -110,4 +110,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact : alexio@trom.tf. L'application me
 
 ## Résumé
 
-Un atlas monofichier en langue roumaine de 19 jeux de la famille du rami (rami roumain, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplifié et d'autres), chacun jouable contre un adversaire IA. Aucun stockage et aucune requête réseau. Licence MIT.
+Un atlas monofichier en langue roumaine de 19 jeux de la famille du rami (rami roumain, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplifié et d'autres), chacun jouable contre un adversaire IA. Aucun stockage et aucune requête réseau. Licence Apache-2.0.

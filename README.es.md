@@ -49,7 +49,7 @@ Descarga `index.html` y ábrelo en un navegador; funciona por completo sin inter
 
 ## Licencia
 
-Licencia MIT — consulta el archivo LICENSE
+Licencia Apache-2.0 — consulta el archivo LICENSE
 
 ## Auditoría
 
@@ -110,4 +110,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf. La aplicación m
 
 ## Resumen
 
-Un atlas monoarchivo en lengua rumana de 19 juegos de la familia del rummy (rummy rumano, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplificado y más), cada uno jugable contra un oponente de IA. Sin almacenamiento y sin solicitudes de red. Licencia MIT.
+Un atlas monoarchivo en lengua rumana de 19 juegos de la familia del rummy (rummy rumano, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplificado y más), cada uno jugable contra un oponente de IA. Sin almacenamiento y sin solicitudes de red. Licencia Apache-2.0.

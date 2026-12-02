@@ -53,7 +53,7 @@ Descărcați `index.html` și deschideți-l în browser; funcționează complet 
 
 ## Licență
 
-Licență MIT — vezi fișierul LICENSE
+Licență Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 
@@ -114,4 +114,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf. Aplicația menți
 
 ## Rezumat
 
-Un atlas într-un singur fișier, în limba română, cu 19 jocuri din familia remi (Remi românesc, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplificat și altele), fiecare jucabil împotriva unui adversar AI. Fără stocare și fără cereri de rețea. Licență MIT.
+Un atlas într-un singur fișier, în limba română, cu 19 jocuri din familia remi (Remi românesc, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplificat și altele), fiecare jucabil împotriva unui adversar AI. Fără stocare și fără cereri de rețea. Licență Apache-2.0.
