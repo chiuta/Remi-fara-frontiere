@@ -110,4 +110,4 @@ Alexio — Alexandru-Ionuț Chiuță. Kapcsolat: alexio@trom.tf. Az alkalmazás 
 
 ## Összefoglaló
 
-Egyetlen fájlban lévő, román nyelvű atlasz a römi családba tartozó 19 játékról (román römi, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, egyszerűsített Mahjong és mások), mindegyik játszható mesterséges intelligenciával vezérelt ellenfél ellen. Nincs tárolás és nincsenek hálózati kérések. MIT licenc.
+Egyetlen fájlban lévő, román nyelvű atlasz a römi családba tartozó 19 játékról (román römi, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, egyszerűsített Mahjong és mások), mindegyik játszható mesterséges intelligenciával vezérelt ellenfél ellen. Nincs tárolás és nincsenek hálózati kérések. Apache-2.0 licenc.

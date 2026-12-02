@@ -112,4 +112,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf. The app mentions 
 
 ## Summary
 
-A single-file Romanian-language atlas of 19 rummy-family games (Romanian Rummy, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplified and more), each playable against an AI opponent. No storage and no network requests. MIT License.
+A single-file Romanian-language atlas of 19 rummy-family games (Romanian Rummy, Gin Rummy, Canasta, Okey, Rummikub, Phase 10, Mahjong simplified and more), each playable against an AI opponent. No storage and no network requests. Apache-2.0 License.
