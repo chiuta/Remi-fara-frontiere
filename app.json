@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "remi-fara-frontiere",
   "name": "Remi fără frontiere — 19 variante jucabile · Atlantykron",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
+  "version": "2.1.5",
+  "updated": "2026-12-13",
   "description": "Atlas Rummy: 19 variante jucabile (Remi Românesc, Gin Rummy, Canasta, Okey, Mahjong, Phase 10 și altele). Piese mari, 100% offline. Atlantykron · Centrul StrING.",
   "egress": [],
   "permissions": [
@@ -20,8 +20,8 @@
     "remi-ff:rules:v1",
     "remi-ff:stat:v1"
   ],
-  "sizeBytes": 1125223,
-  "sha256": "3725c3005ed2f38f875441ba1645ef06a64a68aea18ce24987da69e54507e96a",
+  "sizeBytes": 1127561,
+  "sha256": "0fa8763ac4d6b3d03c0a6021a52fadd6ed230084e6d0a5660721b50c71105dff",
   "csp": {
     "present": true,
     "directives": {

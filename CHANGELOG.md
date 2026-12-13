@@ -1,5 +1,12 @@
 # Jurnal de modificări
 
+## 2.1.5 — 2026-12-13
+
+Audit adversarial (13 decembrie 2026):
+
+- **SEO:** `rel=canonical` către domeniul propriu, Open Graph și Twitter complete (cu `og:image` din depozit), date structurate JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`.
+- fff-info / `app.json` regenerate (suma SHA-256 declarată rămăsese în urma relicențierii).
+
 ## 2.1.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
