@@ -1,5 +1,10 @@
 # Jurnal de modificări
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: filele Atlas/Joacă expun starea curentă (`aria-current="page"`, `aria-controls`) și când jocul se lansează din atlas; înainte exista doar o clasă CSS.
+- Teste: `tests/tabs-aria.test.mjs`.
+
 ## 2.1.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
