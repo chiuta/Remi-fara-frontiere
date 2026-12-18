@@ -20,8 +20,8 @@
     "remi-ff:rules:v1",
     "remi-ff:stat:v1"
   ],
-  "sizeBytes": 1157146,
-  "sha256": "5717853e6e0f67ea053b523926976d204704984fc234bed10f5becd6115f2c98",
+  "sizeBytes": 1158768,
+  "sha256": "63f47eb5d9b784caa36596a46804b8e77e2584063b025ea9fd09e68f4b253936",
   "csp": {
     "present": true,
     "directives": {
@@ -100,10 +100,10 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 0,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
+      "perf": 61,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
     },
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
