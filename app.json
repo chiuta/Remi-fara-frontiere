@@ -20,8 +20,8 @@
     "remi-ff:rules:v1",
     "remi-ff:stat:v1"
   ],
-  "sizeBytes": 1158768,
-  "sha256": "63f47eb5d9b784caa36596a46804b8e77e2584063b025ea9fd09e68f4b253936",
+  "sizeBytes": 1161206,
+  "sha256": "95b4a73691476a765c19d366966bbd03990f59dc6072c9ef7030c89359cbaf60",
   "csp": {
     "present": true,
     "directives": {
@@ -34,7 +34,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self'",
-      "script-src": "'self' sha256×10",
+      "script-src": "'self' sha256×11",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
