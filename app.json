@@ -20,8 +20,8 @@
     "remi-ff:rules:v1",
     "remi-ff:stat:v1"
   ],
-  "sizeBytes": 1162520,
-  "sha256": "3037ab841c435acd3fe2662c5ea8d2801a0a1ed8c53198590a9003a66d521df0",
+  "sizeBytes": 1167521,
+  "sha256": "3445af4571ecd88fb0c7ce788d204e88df363ceaffcdf298b91f2204450bf3fb",
   "csp": {
     "present": true,
     "directives": {
