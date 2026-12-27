@@ -1,5 +1,10 @@
 # Jurnal de modificări
 
+## 2.2.2 — 2026-12-27
+
+- Repară: Knock/Gin pe mâna de după aruncare; Phase 10 se poate termina
+- fff-kit 1.8.5: bara de zoom nu mai acoperă controale; anularea importului și sincronizarea nu mai pierd date.
+
 ## 2.2.1 — 2026-12-27
 
 - «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
